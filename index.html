@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>冬の太良町 三冠王特設サイト</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: 'Noto Sans JP', system-ui, sans-serif;
+      --accent: #f05a28;
+      --accent-dark: #c1441e;
+      --bg: #f7f4ef;
+      --card: #ffffff;
+      --text: #1d1d1f;
+      --muted: #5f666d;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    header {
+      background: linear-gradient(135deg, rgba(0,0,0,0.65), rgba(0,0,0,0.25)),
+        url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1900&q=60') center/cover;
+      color: #fff;
+      text-align: center;
+      padding: 120px 24px 160px;
+    }
+    header h1 { font-size: clamp(2.5rem, 5vw, 4rem); margin: 0; }
+    header p { font-size: 1.25rem; margin: 16px auto 32px; max-width: 640px; }
+    .cta-group {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 14px 28px;
+      border-radius: 999px;
+      font-weight: 600;
+      border: 2px solid transparent;
+      transition: transform .2s;
+    }
+    .btn.primary { background: var(--accent); color: #fff; }
+    .btn.secondary { border-color: #fff; color: #fff; }
+    .btn:hover { transform: translateY(-2px); }
+    main { padding: 64px 20px 120px; max-width: 1160px; margin: auto; }
+    section { margin-bottom: 80px; }
+    h2 { font-size: clamp(1.8rem, 3vw, 2.5rem); margin-bottom: 16px; }
+    .sub { color: var(--muted); margin-bottom: 32px; }
+    .grid {
+      display: grid;
+      gap: 24px;
+    }
+    .grid.three { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+    .card {
+      background: var(--card);
+      border-radius: 20px;
+      padding: 24px;
+      box-shadow: 0 25px 55px rgba(0,0,0,0.07);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 12px;
+      background: rgba(240,90,40,0.1);
+      color: var(--accent-dark);
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .plan-list li { margin-bottom: 10px; }
+    .news-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .news-item { border-left: 3px solid var(--accent); padding-left: 16px; }
+    .lang-tabs {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+    .lang-tabs button {
+      border: none;
+      background: rgba(0,0,0,0.05);
+      padding: 8px 18px;
+      border-radius: 999px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-tabs button.active {
+      background: var(--accent);
+      color: #fff;
+    }
+    .lang-panel { display: none; }
+    .lang-panel.active { display: block; }
+    footer {
+      background: #0f172a;
+      color: #e5e7eb;
+      padding: 40px 24px;
+    }
+    footer .footer-grid {
+      display: grid;
+      gap: 24px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      max-width: 1160px;
+      margin: auto;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>冬の太良町、三冠王が待っている。</h1>
+    <p>竹崎カニ・竹崎カキ・太良みかん──冬だけに揃う「三冠王」を、海と山と温泉が織りなす旅で味わい尽くそう。</p>
+    <div class="cta-group">
+      <a class="btn primary" href="#plans">三冠王ツアーを予約</a>
+      <a class="btn secondary" href="#news">最新の旬をチェック</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="three-crowns">
+      <h2>冬の三冠王</h2>
+      <p class="sub">旬の理由と楽しみ方を3つのストーリーで紹介。</p>
+      <div class="grid three">
+        <article class="card">
+          <span class="pill">竹崎カニ</span>
+          <h3>抱卵メスが冬の主役</h3>
+          <p>有明海の豊富なプランクトンで育ち、冬は卵を抱えたメスが最高潮。濃厚なカニ味噌を活かす「かにまぶし」で贅沢な締めを。</p>
+          <a href="#" aria-label="竹崎カニの詳細">詳しく見る →</a>
+        </article>
+        <article class="card">
+          <span class="pill">竹崎カキ</span>
+          <h3>焼いても縮まない大粒</h3>
+          <p>身が大きく水分が少ないため、炭火でもふっくら。現役漁師直営のカキ小屋で、オーシャンビューとともにライブ体験。</p>
+          <a href="#">詳しく見る →</a>
+        </article>
+        <article class="card">
+          <span class="pill">太良みかん</span>
+          <h3>80品種が週替わり</h3>
+          <p>温暖な斜面と潮風が育む多彩なみかん。道の駅「たらふくみかん通り」で食べ比べや限定スイーツを楽しめる。</p>
+          <a href="#">詳しく見る →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="plans">
+      <h2>体験プラン</h2>
+      <p class="sub">季節限定のおすすめ旅程をピックアップ。</p>
+      <div class="grid three">
+        <article class="card">
+          <h3>三冠王グルメ旅 1日コース</h3>
+          <ul class="plan-list">
+            <li>牡蠣小屋ライブ体験（炭火焼き×ガイド付き）</li>
+            <li>竹崎カニ会席＆温泉入浴</li>
+            <li>道の駅でみかん食べ比べ＆限定スイーツ</li>
+          </ul>
+          <a class="btn primary" href="#">詳細＆予約</a>
+        </article>
+        <article class="card">
+          <h3>多良岳サンライズ＋三冠王ディナー</h3>
+          <ul>
+            <li>専属ガイド付きサンライズトレッキング</li>
+            <li>麓の温泉でリカバリー</li>
+            <li>夜は三冠王フルコース＆星空観察</li>
+          </ul>
+          <a class="btn primary" href="#">詳細＆予約</a>
+        </article>
+        <article class="card">
+          <h3>ファミリー向けみかんラボ</h3>
+          <ul>
+            <li>みかん食べ比べワークショップ（繁体字対応）</li>
+            <li>キッズ向け牡蠣焼き安全レクチャー</li>
+            <li>太良みかんスイーツづくり体験</li>
+          </ul>
+          <a class="btn primary" href="#">詳細＆予約</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="news">
+      <h2>旬ニュース</h2>
+      <div class="news-list">
+        <article class="card news-item">
+          <small>2026.02.20</small>
+          <h3>今週の太良みかんラインナップ</h3>
+          <p>デコポン・せとか・麗紅など7品種が登場。糖度チャートとペアリング提案も更新。</p>
+          <a href="#">詳しく読む →</a>
+        </article>
+        <article class="card news-item">
+          <small>2026.02.18</small>
+          <h3>竹崎牡蠣ライブ配信アーカイブ公開</h3>
+          <p>現役漁師が語る牡蠣の焼き方＆縮まない理由を動画でチェック。</p>
+          <a href="#">視聴する →</a>
+        </article>
+        <article class="card news-item">
+          <small>2026.02.15</small>
+          <h3>三冠王フェア参加店アップデート</h3>
+          <p>カニまぶし×みかんデザートを提供する新店舗を追加。スタンプラリーも開始。</p>
+          <a href="#">一覧を見る →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="languages">
+      <h2>多言語ガイド</h2>
+      <div class="lang-tabs">
+        <button class="active" data-lang="ja">日本語</button>
+        <button data-lang="zh-hans">简体中文</button>
+        <button data-lang="zh-hant">繁體中文</button>
+        <button data-lang="en">English</button>
+      </div>
+      <div class="card lang-panel active" data-lang-panel="ja">
+        <h3>アクセス＆サポート</h3>
+        <p>福岡空港から特急＋シャトルで約1時間45分。主要施設でクレジット・交通系IC・PayPay対応。お問い合わせは太良町観光案内所（0954-67-0065）。</p>
+      </div>
+      <div class="card lang-panel" data-lang-panel="zh-hans">
+        <h3>交通与服务</h3>
+        <p>从福冈机场搭乘特急列车加接驳巴士约105分钟。主要设施支持银联、支付宝、微信支付。</p>
+      </div>
+      <div class="card lang-panel" data-lang-panel="zh-hant">
+        <h3>交通與服務</h3>
+        <p>自福岡機場搭特急＋接駁車約105分鐘。主要店家支援LINE Pay、街口支付、銀聯刷卡。</p>
+      </div>
+      <div class="card lang-panel" data-lang-panel="en">
+        <h3>Access & Support</h3>
+        <p>1h45m from Fukuoka Airport via Limited Express + shuttle. Major venues accept credit cards and mobile payments.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h4>太良町観光協会</h4>
+        <p>〒849-1602 佐賀県藤津郡太良町大字多良1-6<br>Tel. 0954-67-0065</p>
+      </div>
+      <div>
+        <h4>関連リンク</h4>
+        <ul>
+          <li><a href="#">アクセス</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Press Kit</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>SNS</h4>
+        <p>#太良三冠王 をつけて投稿しよう。</p>
+      </div>
+    </div>
+    <p style="text-align:center;margin-top:24px;font-size:0.85rem;">© 2026 TARA Tourism Association. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    const buttons = document.querySelectorAll('.lang-tabs button');
+    const panels = document.querySelectorAll('.lang-panel');
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        buttons.forEach(b => b.classList.remove('active'));
+        panels.forEach(panel => panel.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelector(`[data-lang-panel="${btn.dataset.lang}"]`).classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>
